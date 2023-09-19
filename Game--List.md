@@ -1,146 +1,158 @@
-[#DRIVE](https://yuzu-emu.org/game/drive/)    
-Ace Angler Nintendo Switch version            
-Actraiser Renaissance                
-[Aeon Must Die!](https://yuzu-emu.org/game/aeon-must-die/)                                       
-[Alex Kidd in Miracle World DX](https://yuzu-emu.org/game/alex-kidd-in-miracle-world-dx/)                       
-[ANIMUS: Revenant](https://yuzu-emu.org/game/animus-revenant/)                   
-[Arcaea](https://yuzu-emu.org/game/arcaea/)                
-[Axiom Verge](https://yuzu-emu.org/game/axiom-verge/)        
-Axiom Verge 2        
-Baldo The guardian owls            
-[Battle Brothers](https://yuzu-emu.org/game/battle-brothers-a-turn-based-tactical-rpg/)          
-[Battlezone Gold Edition](https://yuzu-emu.org/game/battlezone-gold-edition/)                                          
-[BEAUTIFUL DESOLATION](https://yuzu-emu.org/game/beautiful-desolation/)            
-[Big Rumble Boxing: Creed Champions](https://yuzu-emu.org/game/big-rumble-boxing-creed-champions/)                    
-Blackwind                                     
-[Cat2048](https://yuzu-emu.org/game/2048-cat/)               
-[Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)                 
-[Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)                           
-[Commandos 2 - HD Remaster](https://yuzu-emu.org/game/commandos-2-hd-remaster/)                  
-[Conarium](https://yuzu-emu.org/game/conarium/)       
-[Convoy](https://yuzu-emu.org/game/convoy-a-tactical-roguelike/)     
-Crash Bandicoot™ N. Sane Trilogy     
-[Crash™ Team Racing Nitro-Fueled, Kart acceleration is faster with higher FPS, giving an unfair competitive advantage](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
-[Cruis'n Blast](https://yuzu-emu.org/game/cruisn-blast/)          
-[Curious Cases](https://yuzu-emu.org/game/curious-cases/)         
-[Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
-[Dark Quest 2](https://yuzu-emu.org/game/dark-quest-2/)          
-[Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)              
-[Diablo III: Eternal Collection](https://yuzu-emu.org/game/diablo-iii-eternal-collection/)              
-[Divinity Original Sin 2](https://yuzu-emu.org/game/divinity-original-sin-2-definitive-edition/)                  
-[Dragon Quest Builders 2](https://yuzu-emu.org/game/dragon-quest-builders-2/)                
-[Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition](https://yuzu-emu.org/game/dragon-quest-r-xi-s-echoes-of-an-elusive-age-definitive-edition/)                         
-Dead Cells                             
-[Eldrador Creatures](https://yuzu-emu.org/game/eldrador-r-creatures/)    
-[Empire Invasion](https://yuzu-emu.org/game/empire-invasion/)    
-[Escape First 3](https://yuzu-emu.org/game/escape-first-3/)    
-[Escape Game Fort Boyard](https://yuzu-emu.org/game/escape-game-fort-boyard/)    
-Eldest Souls         
-[Enter the Gungeon](https://yuzu-emu.org/game/enter-the-gungeon/)                
-Eternal Radiance                      
-[Final Fantasy XV - Pocket Edition HD](https://yuzu-emu.org/game/final-fantasy-xv-pocket-edition-hd/)               
-[Fire Emblem: Three Houses (Locks to 60 with Unlimiter)](https://yuzu-emu.org/game/fire-emblem-three-houses/)          
-[Fitness Boxing 2: Rhythm & Exercise](https://yuzu-emu.org/game/fitness-boxing-2-rhythm-exercise/)                  
-Flashback                          
-[Floor Kids](https://yuzu-emu.org/game/floor-kids/)    
-[Foreclosed](https://yuzu-emu.org/game/foreclosed/)     
-Freddy Spaghetti 2         
-[Ghosts 'n Goblins Resurrection](https://yuzu-emu.org/game/ghosts-n-goblins-resurrection/)        
-[Golf Club Wasteland](https://yuzu-emu.org/game/golf-club-wasteland/)           
-Grey Skies A War of the Worlds Story        
-[Gris](https://yuzu-emu.org/game/gris/)            
-[Hatsune Miku: Project Diva Megamix](https://yuzu-emu.org/game/hatsune-miku-project-diva-mega-mix/)                   
-[Hidden Folks](https://yuzu-emu.org/game/hidden-folks/)    
-[Hidden Through Time](https://yuzu-emu.org/game/hidden-through-time/)    
-[Hollow Knight](https://yuzu-emu.org/game/hollow-knight/)        
-[Holy Potatoes! A Weapon Shop?!](https://yuzu-emu.org/game/holy-potatoes-a-weapon-shop/)           
-[HOT WHEELS UNLEASHED™](https://yuzu-emu.org/game/hot-wheels-unleashed/)                
-[Hungry Shark® World](https://yuzu-emu.org/game/hungry-shark-world/)           
-[KINGDOM HEARTS Melody of Memory](https://yuzu-emu.org/game/kingdom-hearts-melody-of-memory/)              
-[King's Bounty II](https://yuzu-emu.org/game/kings-bounty-ii/)                       
-Little Friends Dogs and Cats                     
-[Little Nightmares™ Complete Edition](https://yuzu-emu.org/game/little-nightmares-complete-edition/)                       
-[Little Nightmares II](https://yuzu-emu.org/game/little-nightmares-ii/)                      
-Live A Live                                               
-[Lovers in a Dangerous Spacetime](https://yuzu-emu.org/game/lovers-in-a-dangerous-spacetime/)                 
-[Marble It Up!](https://yuzu-emu.org/game/marble-it-up/)          
-[Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)                      
-Mech Mechanic Simulator                       
-[Merchant of the Skies (faster camera movement, Game seems normal speed)](https://yuzu-emu.org/game/merchant-of-the-skies/)                 
-[Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster, When the framerate is too high, you may die when sliding under enemies that trigger a cinematic)](https://yuzu-emu.org/game/metroid-dread/)                                                    
-Mistover             
-MLB® The Show™ 22                                            
-MLB® The Show™ 23                               
-[Monster Crown](https://yuzu-emu.org/game/monster-crown/)             
-[Monster Hunter Stories 2: Wings Of Ruin](https://yuzu-emu.org/game/monster-hunter-stories-2-wings-of-ruin/)              
-MouseBot: Escape from CatLab                        
-Ms. Splosion Man       
-[Murder Mystery Machine](https://yuzu-emu.org/game/murder-mystery-machine/)             
-NEO: The World Ends with You               
-[New Pokémon Snap](https://yuzu-emu.org/game/new-pokemon-snap/)            
-[Ni no Kuni II: Revenant Kingdom PRINCE’S EDITION](https://yuzu-emu.org/game/ni-no-kuni-ii-revenant-kingdom-princes-edition/)              
-[Nickelodeon All-Star Brawl](https://yuzu-emu.org/game/nickelodeon-all-star-brawl/)               
-No Man's Sky                                 
-No More Heroes 3         
-[Ori and the Blind Forest: Definitive Edition](https://yuzu-emu.org/game/ori-and-the-blind-forest-definitive-edition/)          
-[Ori and the Will of the Wisps](https://yuzu-emu.org/game/ori-and-the-will-of-the-wisps/)         
-[Overcooked 2](https://yuzu-emu.org/game/overcooked-2/)            
-[Pokémon Brilliant Diamond (NPC's move around faster)](https://yuzu-emu.org/game/pokemon-brilliant-diamond/)                     
-Pokémon Shining Pearl            
-[R-TYPE FINAL 2](https://yuzu-emu.org/game/r-type-r-final-2/)    
-[Red Colony 2](https://yuzu-emu.org/game/red-colony-2/)     
-Redout: Space Assault     
-[Regalia: Of Men and Monarchs - Royal Edition](https://yuzu-emu.org/game/regalia-of-men-and-monarchs-royal-edition/)        
-[RiMS Racing](https://yuzu-emu.org/game/rims-racing/)                           
-Risk of Rain 2                                                
-Rise: Race The Future                                 
-[Road 96](https://yuzu-emu.org/game/road-96/)          
-[Robotech: The Macross Saga HD Edition](https://yuzu-emu.org/game/robotech-the-macross-saga-hd-edition/)         
-Rune Factory 5             
-Shin Megami Tensei V                       
-Shootas, Blood and Teef                                                  
-[Slime Rancher: Plortable Edition](https://yuzu-emu.org/game/slime-rancher-plortable-edition/)            
-[Snipperclips](https://yuzu-emu.org/game/snipperclips-cut-it-out-together/)          
-SnowRunner           
-[Sonic Colours: Ultimate](https://yuzu-emu.org/game/sonic-colors-ultimate/)              
-Soundfall                                         
-Space Blaze                                             
-[Space Commander: War and Trade](https://yuzu-emu.org/game/space-commander-war-and-trade/)     
-Star Renegades        
-STAR WARS Episode I Racer                                         
-Stranded Deep              
-[Subdivision Infinity DX (Unknown as i can't reach the native framerate of 60 but game seems full speed under 60)](https://yuzu-emu.org/game/subdivision-infinity-dx/)         
-[Subnautica](https://yuzu-emu.org/game/subnautica/)             
-[Subnautica Below Zero](https://yuzu-emu.org/game/subnautica-below-zero/)            
-[Sunless Skies](https://yuzu-emu.org/game/sunless-skies-sovereign-edition/)               
-[Super Monkey Ball: Banana Blitz HD](https://yuzu-emu.org/game/super-monkey-ball-banana-blitz-hd/)                    
-Surgeon Simulator CPR                                            
-[Team Sonic Racing](https://yuzu-emu.org/game/team-sonic-racing/)            
-Tachyon Project                  
-[Tetris® Effect: Connected](https://yuzu-emu.org/game/tetris-r-effect-connected/)                  
-[The Experiment: Escape Room](https://yuzu-emu.org/game/the-experiment-escape-room/)            
-[The Game Of Life 2](https://yuzu-emu.org/game/the-game-of-life-2/)                 
-THE HOUSE OF THE DEAD: Remake                     
-[The Station](https://yuzu-emu.org/game/the-station/)           
-[THE TAKEOVER](https://yuzu-emu.org/game/the-takeover/)          
-[Thief Simulator](https://yuzu-emu.org/game/thief-simulator/)               
-[TINY METAL: FULL METAL RUMBLE](https://yuzu-emu.org/game/tiny-metal-full-metal-rumble/)              
-[Titan Chaser](https://yuzu-emu.org/game/titan-chaser/)          
-[Titanic Mystery](https://yuzu-emu.org/game/1912-titanic-mystery/)         
-[Trailblazers](https://yuzu-emu.org/game/trailblazers/)                  
-[TRANSFORMERS: BATTLEGROUNDS](https://yuzu-emu.org/game/transformers-battlegrounds/)            
-TRIANGLE STRATEGY                     
-[Turnip Boy Commits Tax Evasion](https://yuzu-emu.org/game/turnip-boy-commits-tax-evasion/)             
-UltraAge         
-[Ultrawings Flat](https://yuzu-emu.org/game/ultrawings/)            
-[Valthirian Arc: Hero School Story](https://yuzu-emu.org/game/valthirian-arc-hero-school-story/)            
-[Warhammer Age of Sigmar: Storm Ground](https://yuzu-emu.org/game/warhammer-age-of-sigmar-storm-ground/)                  
-[Warhammer Quest](https://yuzu-emu.org/game/warhammer-quest/)          
-[Warhammer Quest 2](https://yuzu-emu.org/game/warhammer-quest-2-the-end-times/)             
-[Warp Frontier](https://yuzu-emu.org/game/warp-frontier/)                   
-[Wax Museum](https://yuzu-emu.org/game/wax-museum/)                   
-[Windbound](https://yuzu-emu.org/game/windbound/)          
-[World Of Final Fantasy - Maxima](https://yuzu-emu.org/game/world-of-final-fantasy-maxima/)           
-[Wrestledunk Sports](https://yuzu-emu.org/game/wrestledunk-sports/)              
-[Zengeon](https://yuzu-emu.org/game/zengeon/)             
+- [#DRIVE](https://yuzu-emu.org/game/drive/)
+- Ace Angler Nintendo Switch version
+- Actraiser Renaissance
+- [Aeon Must Die!](https://yuzu-emu.org/game/aeon-must-die/)
+- [Alex Kidd in Miracle World DX](https://yuzu-emu.org/game/alex-kidd-in-miracle-world-dx/)
+- [ANIMUS: Revenant](https://yuzu-emu.org/game/animus-revenant/)
+- [Arcaea](https://yuzu-emu.org/game/arcaea/)
+- [Axiom Verge](https://yuzu-emu.org/game/axiom-verge/)
+- Axiom Verge 2
+- Baldo The guardian owls
+- [Battle Brothers](https://yuzu-emu.org/game/battle-brothers-a-turn-based-tactical-rpg/)
+- [Battlezone Gold Edition](https://yuzu-emu.org/game/battlezone-gold-edition/)
+- [BEAUTIFUL DESOLATION](https://yuzu-emu.org/game/beautiful-desolation/)
+- [Big Rumble Boxing: Creed Champions](https://yuzu-emu.org/game/big-rumble-boxing-creed-champions/)
+- Blackwind
+- [Cat2048](https://yuzu-emu.org/game/2048-cat/)
+- [Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)
+- [Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)
+- [Commandos 2 - HD Remaster](https://yuzu-emu.org/game/commandos-2-hd-remaster/)
+- [Conarium](https://yuzu-emu.org/game/conarium/)
+- [Convoy](https://yuzu-emu.org/game/convoy-a-tactical-roguelike/)
+- Crash Bandicoot™ N. Sane Trilogy
+- [Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)
+  - The different physics give an unfair competitive advantage (video below: the player is at 100+ FPS, the ghost is at 30 FPS)
 
+https://github.com/SuperSamus/Dynamic-Frame-Rate-Wiki/assets/40663462/6064a598-9f21-48ed-99e1-97a9f4bc2cbe
+
+- [Cruis'n Blast](https://yuzu-emu.org/game/cruisn-blast/)
+- [Curious Cases](https://yuzu-emu.org/game/curious-cases/)
+- [Cytus α](https://yuzu-emu.org/game/cytus-a/)
+- [Dark Quest 2](https://yuzu-emu.org/game/dark-quest-2/)
+- [Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)
+- [Diablo III: Eternal Collection](https://yuzu-emu.org/game/diablo-iii-eternal-collection/)
+- [Divinity Original Sin 2](https://yuzu-emu.org/game/divinity-original-sin-2-definitive-edition/)
+- [Dragon Quest Builders 2](https://yuzu-emu.org/game/dragon-quest-builders-2/)
+- [Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition](https://yuzu-emu.org/game/dragon-quest-r-xi-s-echoes-of-an-elusive-age-definitive-edition/)
+- Dead Cells
+- [Eldrador Creatures](https://yuzu-emu.org/game/eldrador-r-creatures/)
+- [Empire Invasion](https://yuzu-emu.org/game/empire-invasion/)
+- [Escape First 3](https://yuzu-emu.org/game/escape-first-3/)
+- [Escape Game Fort Boyard](https://yuzu-emu.org/game/escape-game-fort-boyard/)
+- Eldest Souls
+- [Enter the Gungeon](https://yuzu-emu.org/game/enter-the-gungeon/)
+- Eternal Radiance
+- [Final Fantasy XV - Pocket Edition HD](https://yuzu-emu.org/game/final-fantasy-xv-pocket-edition-hd/)
+- [Fire Emblem: Three Houses (Locks to 60 with Unlimiter)](https://yuzu-emu.org/game/fire-emblem-three-houses/)
+- [Fitness Boxing 2: Rhythm & Exercise](https://yuzu-emu.org/game/fitness-boxing-2-rhythm-exercise/)
+- Flashback
+- [Floor Kids](https://yuzu-emu.org/game/floor-kids/)
+- [Foreclosed](https://yuzu-emu.org/game/foreclosed/)
+- Freddy Spaghetti 2
+- [Ghosts 'n Goblins Resurrection](https://yuzu-emu.org/game/ghosts-n-goblins-resurrection/)
+- [Golf Club Wasteland](https://yuzu-emu.org/game/golf-club-wasteland/)
+- Grey Skies A War of the Worlds Story
+- [Gris](https://yuzu-emu.org/game/gris/)
+- [Hatsune Miku: Project Diva Megamix](https://yuzu-emu.org/game/hatsune-miku-project-diva-mega-mix/)
+- [Hidden Folks](https://yuzu-emu.org/game/hidden-folks/)
+- [Hidden Through Time](https://yuzu-emu.org/game/hidden-through-time/)
+- [Hollow Knight](https://yuzu-emu.org/game/hollow-knight/)
+- [Holy Potatoes! A Weapon Shop?!](https://yuzu-emu.org/game/holy-potatoes-a-weapon-shop/)
+- [HOT WHEELS UNLEASHED™](https://yuzu-emu.org/game/hot-wheels-unleashed/)
+- [Hungry Shark® World](https://yuzu-emu.org/game/hungry-shark-world/)
+- [KINGDOM HEARTS Melody of Memory](https://yuzu-emu.org/game/kingdom-hearts-melody-of-memory/)
+- [King's Bounty II](https://yuzu-emu.org/game/kings-bounty-ii/)
+- Little Friends Dogs and Cats
+- [Little Nightmares™ Complete Edition](https://yuzu-emu.org/game/little-nightmares-complete-edition/)
+- [Little Nightmares II](https://yuzu-emu.org/game/little-nightmares-ii/)
+- Live A Live
+- [Lovers in a Dangerous Spacetime](https://yuzu-emu.org/game/lovers-in-a-dangerous-spacetime/)
+- [Marble It Up!](https://yuzu-emu.org/game/marble-it-up/)
+- [Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)
+- Mech Mechanic Simulator
+- [Merchant of the Skies](https://yuzu-emu.org/game/merchant-of-the-skies/)
+- Camera movement is faster
+- [Metroid Dread](https://yuzu-emu.org/game/metroid-dread/)
+  - Map screen scrolls faster
+  - Cutscenes are locked to 30 FPS
+  - If the framerate is too high (more than 120 FPS), you may die when sliding under enemies that trigger a cinematic (they exist only in the early game: the first E.M.M.I. tutorial and Corpius)
+    - That E.M.M.I. slide (if it didn't kill you) may not go far enough, and end right next to the E.M.M.I, forcing you to counter it[^2] (starts happening at ~120 FPS, almost guaranteed at 144+ FPS)
+- Mistover
+- MLB® The Show™ 22
+- MLB® The Show™ 23
+- [Monster Crown](https://yuzu-emu.org/game/monster-crown/)
+- [Monster Hunter Stories 2: Wings Of Ruin](https://yuzu-emu.org/game/monster-hunter-stories-2-wings-of-ruin/)
+- MouseBot: Escape from CatLab
+- Ms. Splosion Man
+- [Murder Mystery Machine](https://yuzu-emu.org/game/murder-mystery-machine/)
+- NEO: The World Ends with You
+- [New Pokémon Snap](https://yuzu-emu.org/game/new-pokemon-snap/)
+- [Ni no Kuni II: Revenant Kingdom PRINCE’S EDITION](https://yuzu-emu.org/game/ni-no-kuni-ii-revenant-kingdom-princes-edition/)
+- [Nickelodeon All-Star Brawl](https://yuzu-emu.org/game/nickelodeon-all-star-brawl/)
+- No Man's Sky
+- No More Heroes 3
+- [Ori and the Blind Forest: Definitive Edition](https://yuzu-emu.org/game/ori-and-the-blind-forest-definitive-edition/)
+- [Ori and the Will of the Wisps](https://yuzu-emu.org/game/ori-and-the-will-of-the-wisps/)
+- [Overcooked 2](https://yuzu-emu.org/game/overcooked-2/)
+- [Pokémon Brilliant Diamond](https://yuzu-emu.org/game/pokemon-brilliant-diamond/)
+  - NPCs move around faster
+- [Pokémon Shining Pearl](https://yuzu-emu.org/game/pokemon-shining-pearl/)
+  - NPCs move around faster
+- [R-TYPE FINAL 2](https://yuzu-emu.org/game/r-type-r-final-2/)
+- [Red Colony 2](https://yuzu-emu.org/game/red-colony-2/)
+- Redout: Space Assault
+- [Regalia: Of Men and Monarchs - Royal Edition](https://yuzu-emu.org/game/regalia-of-men-and-monarchs-royal-edition/)
+- [RiMS Racing](https://yuzu-emu.org/game/rims-racing/)
+- Risk of Rain 2
+- Rise: Race The Future
+- [Road 96](https://yuzu-emu.org/game/road-96/)
+- [Robotech: The Macross Saga HD Edition](https://yuzu-emu.org/game/robotech-the-macross-saga-hd-edition/)
+- Rune Factory 5
+- Shin Megami Tensei V
+- Shootas, Blood and Teef
+- [Slime Rancher: Plortable Edition](https://yuzu-emu.org/game/slime-rancher-plortable-edition/)
+- [Snipperclips](https://yuzu-emu.org/game/snipperclips-cut-it-out-together/)
+- SnowRunner
+- [Sonic Colours: Ultimate](https://yuzu-emu.org/game/sonic-colors-ultimate/)
+- Soundfall
+- Space Blaze
+- [Space Commander: War and Trade](https://yuzu-emu.org/game/space-commander-war-and-trade/)
+- Star Renegades
+- STAR WARS Episode I Racer
+- Stranded Deep
+- [Subdivision Infinity DX](https://yuzu-emu.org/game/subdivision-infinity-dx/)
+- [Subnautica](https://yuzu-emu.org/game/subnautica/)
+- [Subnautica Below Zero](https://yuzu-emu.org/game/subnautica-below-zero/)
+- [Sunless Skies](https://yuzu-emu.org/game/sunless-skies-sovereign-edition/)
+- [Super Monkey Ball: Banana Blitz HD](https://yuzu-emu.org/game/super-monkey-ball-banana-blitz-hd/)
+- Surgeon Simulator CPR
+- [Team Sonic Racing](https://yuzu-emu.org/game/team-sonic-racing/)
+- Tachyon Project
+- [Tetris® Effect: Connected](https://yuzu-emu.org/game/tetris-r-effect-connected/)
+- [The Experiment: Escape Room](https://yuzu-emu.org/game/the-experiment-escape-room/)
+- [The Game Of Life 2](https://yuzu-emu.org/game/the-game-of-life-2/)
+- THE HOUSE OF THE DEAD: Remake
+- [The Station](https://yuzu-emu.org/game/the-station/)
+- [THE TAKEOVER](https://yuzu-emu.org/game/the-takeover/)
+- [Thief Simulator](https://yuzu-emu.org/game/thief-simulator/)
+- [TINY METAL: FULL METAL RUMBLE](https://yuzu-emu.org/game/tiny-metal-full-metal-rumble/)
+- [Titan Chaser](https://yuzu-emu.org/game/titan-chaser/)
+- [Titanic Mystery](https://yuzu-emu.org/game/1912-titanic-mystery/)
+- [Trailblazers](https://yuzu-emu.org/game/trailblazers/)
+- [TRANSFORMERS: BATTLEGROUNDS](https://yuzu-emu.org/game/transformers-battlegrounds/)
+- TRIANGLE STRATEGY
+- [Turnip Boy Commits Tax Evasion](https://yuzu-emu.org/game/turnip-boy-commits-tax-evasion/)
+- UltraAge
+- [Ultrawings Flat](https://yuzu-emu.org/game/ultrawings/)
+- [Valthirian Arc: Hero School Story](https://yuzu-emu.org/game/valthirian-arc-hero-school-story/)
+- [Warhammer Age of Sigmar: Storm Ground](https://yuzu-emu.org/game/warhammer-age-of-sigmar-storm-ground/)
+- [Warhammer Quest](https://yuzu-emu.org/game/warhammer-quest/)
+- [Warhammer Quest 2](https://yuzu-emu.org/game/warhammer-quest-2-the-end-times/)
+- [Warp Frontier](https://yuzu-emu.org/game/warp-frontier/)
+- [Wax Museum](https://yuzu-emu.org/game/wax-museum/)
+- [Windbound](https://yuzu-emu.org/game/windbound/)
+- [World Of Final Fantasy - Maxima](https://yuzu-emu.org/game/world-of-final-fantasy-maxima/)
+- [Wrestledunk Sports](https://yuzu-emu.org/game/wrestledunk-sports/)
+- [Zengeon](https://yuzu-emu.org/game/zengeon/)
+
+[^1]: Due to the scripted nature of the sequence, the E.M.M.I. recovers immediately after the slide, which is supposed to go outside the E.M.M.I.'s range.
