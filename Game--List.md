@@ -75,8 +75,9 @@ https://github.com/SuperSamus/Dynamic-Frame-Rate-Wiki/assets/40663462/6064a598-9
 - [Metroid Dread](https://yuzu-emu.org/game/metroid-dread/)
   - Map screen scrolls faster
   - Cutscenes are locked to 30 FPS
+    - Cutscenes can be unlocked with [this mod](https://github.com/theboy181/switch-ptchtxt-mods/blob/main/Metroid%20Dread/%5B010093801237C000%5D/2.1.0/60fps.rar) (audio will be a little desynced)
   - If the framerate is too high (more than 120 FPS), you may die when sliding under enemies that trigger a cinematic (they exist only in the early game: the first E.M.M.I. tutorial and Corpius)
-    - That E.M.M.I. slide (if it didn't kill you) may not go far enough, and end right next to the E.M.M.I, forcing you to counter it[^2] (starts happening at ~120 FPS, almost guaranteed at 144+ FPS)
+    - That E.M.M.I. slide (if it didn't kill you) may not go far enough, and end right next to the E.M.M.I, forcing you to counter it[^1] (starts happening at ~120 FPS, almost guaranteed at 144+ FPS)
 - Mistover
 - MLB® The Show™ 22
 - MLB® The Show™ 23
